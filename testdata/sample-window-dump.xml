@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<hierarchy rotation="0">
+  <node index="0" text="" resource-id="" class="android.widget.FrameLayout" bounds="[0,0][1080,2400]" clickable="false" enabled="true" focusable="false" checkable="false" checked="false" scrollable="false" password="false">
+    <node index="0" text="微信支付" resource-id="com.tencent.mm:id/title" class="android.widget.TextView" bounds="[100,200][400,280]" clickable="false" enabled="true" focusable="false" checkable="false" checked="false" scrollable="false" password="false" />
+    <node index="1" text="付款 ¥99.00" resource-id="com.tencent.mm:id/pay" class="android.widget.Button" bounds="[440,1800][640,1900]" clickable="true" enabled="true" focusable="true" checkable="false" checked="false" scrollable="false" password="false" />
+    <node index="2" text="取消" resource-id="com.tencent.mm:id/cancel" class="android.widget.Button" bounds="[440,1950][640,2050]" clickable="true" enabled="true" focusable="true" checkable="false" checked="false" scrollable="false" password="false" />
+  </node>
+</hierarchy>

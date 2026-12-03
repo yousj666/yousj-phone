@@ -1,0 +1,20 @@
+# Binaries (root binary only; must NOT match cmd/yousjphone/)
+/yousjphone
+
+# Go build cache / test output
+*.test
+*.out
+
+# Local run history (screenshots + JSONL logs, device-specific)
+/runs/
+
+# Android companion: local SDK path, build outputs, APKs (ship via Releases)
+android/companion/local.properties
+android/companion/app/build/
+android/companion/manual-build/
+*.apk
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/

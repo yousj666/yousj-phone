@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YousjPhone 伴侣</string>
+    <string name="accessibility_service_description">YousjPhone 伴侣：让 AI 在副屏（隐藏的第二屏）上点按、滑动、输入文字。只在任务时开启，任务结束请关闭——银行 App 会拒绝在无障碍服务开启的手机上运行。</string>
+    <string name="status_a11y_off">无障碍服务：未开启</string>
+    <string name="status_a11y_on">无障碍服务：已开启</string>
+    <string name="status_socket_off">Socket 服务：未运行</string>
+    <string name="status_socket_on">Socket 服务：运行中（@yousjphone_companion）</string>
+    <string name="btn_open_settings">打开无障碍设置</string>
+    <string name="btn_start_service">启动 Socket 服务</string>
+    <string name="btn_stop_service">停止 Socket 服务</string>
+    <string name="hint_forward">电脑侧接入：adb forward tcp:18777 localabstract:yousjphone_companion\n（端口号由网关定，抽象 socket 名固定）</string>
+    <string name="hint_a11y">无障碍服务默认手动开启。网关只在任务开始时经 adb 打开、任务结束时关掉；不想被网关开关时，在系统设置里手动开关即可。</string>
+</resources>
